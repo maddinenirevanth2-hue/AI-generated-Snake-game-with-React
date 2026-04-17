@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Beats",
+  "description": "A cyberpunk-themed web app integrating a playable Snake game with a custom neon music player featuring AI-generated demo tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
